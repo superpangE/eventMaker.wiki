@@ -9,7 +9,8 @@
   </div>
 </details>
 
-<summary>⛲ 세미나 </summary>
+<details>
+  <summary>⛲ 세미나 </summary>
   <div markdown="1">
     <ul>
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Week1.-Express-%ED%95%99%EC%8A%B5"> Week1. Express - 기훈</a> </li>
@@ -22,4 +23,3 @@
     
   </div>
 </details>
-
