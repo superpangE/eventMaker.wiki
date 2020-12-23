@@ -1,6 +1,6 @@
 ### [🏠 Home]()
 
-### 🌃 MCinside
+### 🌃 eventMaker
 - [기획서](https://docs.google.com/presentation/d/1up9b13L1eodgSs0WBs8yH4EUEnq_RRMrBL_B6xKHjdM/edit#slide=id.p)
 <details>
   <summary>⛺ 스크럼 </summary>
@@ -15,7 +15,7 @@
     <ul>
 
 
-    
+    </ul>
   </div>
 </details>
 
