@@ -32,5 +32,4 @@
 
 # DB 다이어그램
 
-
-
+![](https://ifh.cc/g/vmthFo.jpg)
