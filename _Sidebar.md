@@ -13,7 +13,8 @@
       <li><a href = "https://github.com/superpangE/eventMaker/wiki/Day3-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day3 스크럼</a></li>
       <li><a href = "https://github.com/superpangE/eventMaker/wiki/Day4-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day4 스크럼</a></li>
       <li><a href = "https://github.com/superpangE/eventMaker/wiki/Day5-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day5 스크럼</a></li>
-
+      <li><a href = "https://github.com/superpangE/eventMaker/wiki/Day6-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day6 스크럼</a></li>
+      <li><a href = "https://github.com/superpangE/eventMaker/wiki/Day7-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day7 스크럼</a></li>
    </ul>
   </div>
 </details>
