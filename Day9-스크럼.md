@@ -3,6 +3,7 @@
 - [x] 모달의 Input 박스에서 입력받은 제목을 사용한 Column생성
 - [x] 버튼 이벤트 중복 버그 수정
 - [x] Hamburger 로고 Mouseover 및 Mouseout 이벤트 삽입
+- [x] 전체 폰트 적용
 
 ## 내일 할 일
 
